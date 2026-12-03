@@ -1,9 +1,9 @@
-::: {align="center"}
+ {align="center"}
 # 🛡️ Cyber Security Beginner Course
 
 ### Learn Cyber Security from the Ground Up --- One Lecture at a Time
 
-```{=html}
+{=html}
 <p>
 ```
 `<img src="https://img.shields.io/badge/Course-Beginner%20Friendly-2ea44f?style=for-the-badge&logo=bookstack&logoColor=white" alt="Beginner Friendly">`{=html}
