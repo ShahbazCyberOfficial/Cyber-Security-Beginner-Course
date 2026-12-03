@@ -1,143 +1,183 @@
- {align="center"}
-# 🛡️ Cyber Security Beginner Course
+<div align="center">
 
-### Learn Cyber Security from the Ground Up --- One Lecture at a Time
+<!--
+  CYBER SECURITY BEGINNER COURSE
+  Repository README
+-->
 
-{=html}
+<img src="https://img.shields.io/badge/━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━-0d1117?style=for-the-badge" alt="">
+
+# 🛡️ CYBER SECURITY
+# BEGINNER COURSE
+
+### `LEARN • PRACTISE • PROTECT`
+
 <p>
-```
-`<img src="https://img.shields.io/badge/Course-Beginner%20Friendly-2ea44f?style=for-the-badge&logo=bookstack&logoColor=white" alt="Beginner Friendly">`{=html}
-`<img src="https://img.shields.io/badge/Focus-Cyber%20Security-0A66C2?style=for-the-badge&logo=datadog&logoColor=white" alt="Cyber Security">`{=html}
-`<img src="https://img.shields.io/badge/Format-PDF%20Lectures-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="PDF Lectures">`{=html}
-`<img src="https://img.shields.io/badge/Level-Entry%20Level-orange?style=for-the-badge&logo=target&logoColor=white" alt="Entry Level">`{=html}
-```{=html}
+  <img src="https://img.shields.io/badge/LEVEL-BEGINNER-00D4AA?style=for-the-badge&labelColor=090909" alt="Beginner Level">
+  <img src="https://img.shields.io/badge/FORMAT-PDF%20LECTURES-58A6FF?style=for-the-badge&labelColor=090909" alt="PDF Lectures">
+  <img src="https://img.shields.io/badge/FOCUS-INFORMATION%20SECURITY-BC8CFF?style=for-the-badge&labelColor=090909" alt="Information Security">
+  <img src="https://img.shields.io/badge/PURPOSE-EDUCATIONAL-F0883E?style=for-the-badge&labelColor=090909" alt="Educational">
 </p>
-```
-**A simple and practical learning resource for students who are starting
-their journey in Cyber Security.**
-:::
 
-------------------------------------------------------------------------
+**A structured, beginner-friendly learning resource to build strong Cyber Security fundamentals.**
 
-## 📌 About This Course
+<p>
+  <em>Understand the concepts. Explore the tools. Practise responsibly.</em>
+</p>
 
-Welcome to the **Cyber Security Beginner Course**!
+</div>
 
-This repository contains easy-to-understand lecture notes designed for
-students and beginners. The course introduces important cyber security
-concepts, networking fundamentals, Linux, security tools, and basic
-security testing.
+---
 
-The material uses **simple English, clear explanations, practical
-examples, class activities, and homework** to make learning easier.
+## ◈ ABOUT THE PROJECT
 
-> 🎯 **Our goal:** Build a strong foundation in cyber security before
-> moving towards advanced tools and techniques.
+Welcome to the **Cyber Security Beginner Course** repository.
 
-## 📚 Course Materials
+This project is designed for students, IT learners, and anyone who wants to understand the fundamentals of Cyber Security from the beginning. It provides lecture material in simple English, with clear explanations and practical learning activities.
 
-The course is currently organized into **three PDF resources**:
+The course starts with basic security concepts and gradually introduces networking, Linux, Kali Linux, security tools, and introductory security testing.
 
-  ---------------------------------------------------------------------------------------------------------------------------
-  Resource                Topics                  Download
-  ----------------------- ----------------------- ---------------------------------------------------------------------------
-  📘 **Lecture 01**       Introduction to Cyber   [Open PDF](Cyber_Security_Lecture_1_Shahbaz_Bhutta.pdf)
-                          Security and its basic  
-                          concepts                
+> **MISSION**  
+> Make Cyber Security easier to understand through structured lessons, simple explanations, and responsible hands-on learning.
 
-  📗 **Lecture 02**       Foundational cyber      [Open PDF](Cyber_Security_Lecture_2_Shahbaz_Bhutta.pdf)
-                          security learning       
-                          material                
+---
 
-  📙 **Lectures 03--16**  Security principles,    [Open
-                          networking, Linux, Kali PDF](Cyber_Security_Complete_Course_Lectures_03_to_16_Shahbaz_Bhutta.pdf)
-                          Linux, tools, Nmap, web 
-                          security, Burp Suite,   
-                          and practical learning  
-  ---------------------------------------------------------------------------------------------------------------------------
+## ◈ COURSE CONTENT
 
-📥 **How to use:** Open a PDF link above to view or download the lecture
-material. For the best learning experience, study the lectures in order.
+The repository currently includes **three PDF learning resources**, arranged in the recommended study order.
 
-## 🧠 What You Will Learn
+| No. | Learning Resource | Main Focus | Material |
+|:---:|---|---|:---:|
+| `01` | **Lecture 01** | Introduction to Cyber Security | [📘 View PDF](Cyber_Security_Lecture_1_Shahbaz_Bhutta.pdf) |
+| `02` | **Lecture 02** | Beginner Cyber Security Learning Material | [📗 View PDF](Cyber_Security_Lecture_2_Shahbaz_Bhutta.pdf) |
+| `03` | **Lectures 03–16** | Security principles, networking, Linux, Kali Linux, tools, Nmap, web security, Burp Suite, and practical learning | [📙 View PDF](Cyber_Security_Complete_Course_Lectures_03_to_16_Shahbaz_Bhutta.pdf) |
 
-By following this course, learners will be introduced to:
+<sub>Tip: Open a PDF link to preview or download the lecture notes. Study the resources in sequence for a better learning experience.</sub>
 
--   🛡️ Cyber Security fundamentals and common security concepts
--   🔐 The CIA Triad: Confidentiality, Integrity, and Availability
--   🌐 Networking basics, IP addresses, ports, and protocols
--   🧩 The OSI Model and TCP/IP concepts
--   🐧 Linux command-line basics
--   🐉 Kali Linux and its role in security testing
--   🔎 Introduction to tools such as Nmap and Burp Suite
--   🕸️ Basic web security concepts and common vulnerabilities
--   🧪 Safe, beginner-level security testing in an authorized lab
--   📋 Practical activities, revision, and assessment
+---
 
-## 🧰 Tools Introduced
+## ◈ WHAT YOU WILL LEARN
 
-  -----------------------------------------------------------------------
-  Tool                                Beginner-level purpose
-  ----------------------------------- -----------------------------------
-  🐉 **Kali Linux**                   A Linux distribution used for
-                                      security learning and testing
+This course introduces the following core topics:
 
-  🔍 **Nmap**                         Network discovery and port scanning
+| Area | Topics |
+|---|---|
+| 🛡️ **Security Fundamentals** | Cyber Security basics, security principles, CIA Triad |
+| 🌐 **Networking** | IP addresses, MAC addresses, ports, protocols, OSI Model |
+| 🔗 **Network Concepts** | TCP, UDP, DNS, HTTP, HTTPS |
+| 🐧 **Linux** | Linux introduction, terminal, and basic commands |
+| 🐉 **Kali Linux** | Introduction to a security-focused Linux distribution |
+| 🔍 **Security Tools** | Introduction to common tools used in security learning |
+| 📡 **Network Scanning** | Basic Nmap concepts and authorized scanning |
+| 🕸️ **Web Security** | Web application security and common vulnerability concepts |
+| 🧰 **Burp Suite** | Introduction to inspecting web application traffic |
+| 🧪 **Practical Learning** | Safe lab practice, activities, revision, and assessment |
 
-  🦊 **Burp Suite**                   Inspecting and testing web
-                                      application traffic
+---
 
-  💻 **Linux Terminal**               Practising basic commands and
-                                      system navigation
-  -----------------------------------------------------------------------
+## ◈ TOOLS INTRODUCED
 
-*Tools are introduced for educational use. Always practise in your own
-lab or on systems where you have clear permission.*
+The learning material introduces selected tools and platforms used in Cyber Security education.
 
-## 🎓 Who Is This Course For?
+<p>
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux">
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logo=linux&logoColor=white" alt="Nmap">
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite">
+  <img src="https://img.shields.io/badge/Linux-222222?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+</p>
 
--   Students who want to start learning Cyber Security
--   Beginners with little or no technical background
--   IT students who want to strengthen their fundamentals
--   Learners interested in ethical hacking and security testing
+- **Kali Linux** — A Linux distribution commonly used for security testing and learning.
+- **Nmap** — A tool used for network discovery and port scanning.
+- **Burp Suite** — A platform used to inspect and test web application traffic.
+- **Linux Terminal** — A command-line environment for practising Linux commands.
 
-## 🚀 Suggested Learning Path
+---
 
-1.  Start with Lecture 01 and understand the basic meaning of Cyber
-    Security.
-2.  Complete Lecture 02 and revise the key concepts.
-3.  Study Lectures 03--16 in sequence.
-4.  Practise the class activities in a safe lab environment.
-5.  Complete the homework and final revision.
+## ◈ WHO SHOULD USE THIS COURSE?
 
-## ⚖️ Ethical Use & Disclaimer
+This course is suitable for:
 
-This repository is created for **education and awareness only**.
+- 🎓 Students starting their Cyber Security journey.
+- 💻 IT and Computer Science learners.
+- 🌱 Beginners with little or no previous Cyber Security experience.
+- 🔐 Learners interested in ethical hacking and defensive security.
+- 📚 Anyone who wants to strengthen their technical fundamentals.
 
--   ✅ Test only your own devices, applications, and lab environments.
--   ✅ Get clear permission before testing any system or network.
--   ❌ Do not use these learning materials to access, damage, or disrupt
-    systems without authorization.
--   🔐 Use cyber security knowledge responsibly and ethically.
+---
 
-## 🤝 Contributions
+## ◈ RECOMMENDED LEARNING ROADMAP
 
-Suggestions that improve clarity, learning quality, or beginner
-understanding are welcome. If you find an error or have an idea for
-improvement, you can open an **Issue** or submit a **Pull Request**.
+Follow this simple learning path:
 
-## 👨‍💻 Author
+1. **Start with Lecture 01** — Understand what Cyber Security means.
+2. **Continue with Lecture 02** — Build your basic knowledge.
+3. **Study Lectures 03–16** — Learn the topics step by step.
+4. **Practise safely** — Use your own lab environment.
+5. **Review and improve** — Complete activities and revise important concepts.
 
-**Prepared by: Shahbaz Bhutta**
+---
 
-Cyber Security Learner \| IT Graduate \| Beginner-Friendly Learning
-Resources
+## ◈ LEARNING APPROACH
 
-------------------------------------------------------------------------
+The course focuses on:
 
-::: {align="center"}
-### 🌟 Keep Learning. Keep Practising. Stay Ethical. 🌟
+- Simple and beginner-friendly explanations.
+- Important definitions and examples.
+- Step-by-step introduction to technical topics.
+- Class activities and homework.
+- Practical learning in a safe and authorized environment.
 
-**Cyber Security is not just about tools --- it is about understanding,
-protecting, and securing digital systems.**
-:::
+---
+
+## ◈ ETHICAL USE & DISCLAIMER
+
+**This repository is intended for educational purposes only.**
+
+Cyber Security skills must always be used legally and responsibly.
+
+- ✅ Practise on your own devices, applications, and lab environments.
+- ✅ Obtain clear permission before testing any network or system.
+- ✅ Follow applicable laws, policies, and responsible disclosure practices.
+- ❌ Never access, damage, disrupt, or test systems without authorization.
+- ❌ Do not use the material for illegal activities.
+
+**Learn ethically. Practise safely. Protect digital systems.**
+
+---
+
+## ◈ CONTRIBUTIONS & FEEDBACK
+
+Suggestions and improvements are welcome.
+
+If you notice an error or have an idea that could make the learning material better, you can:
+
+- Open an **Issue** to report a problem or suggest an improvement.
+- Submit a **Pull Request** with a helpful correction or contribution.
+
+Please keep all contributions relevant, respectful, and educational.
+
+---
+
+## ◈ AUTHOR
+
+<div align="center">
+
+### 👨‍💻 Prepared by **Shahbaz Bhutta**
+
+**Cyber Security | Information Technology | Continuous Learning**
+
+*Building knowledge one concept at a time.*
+
+</div>
+
+---
+
+<div align="center">
+
+### ⚡ THINK • LEARN • SECURE ⚡
+
+**Cyber Security is not only about using tools. It is about understanding risks, protecting information, and making the digital world safer.**
+
+<sub>Thank you for visiting this repository. Keep learning and keep practising responsibly. 🛡️</sub>
+
+</div>
